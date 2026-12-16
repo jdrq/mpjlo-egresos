@@ -1,0 +1,1456 @@
+<style type="text/css">
+	
+body
+{
+	font-weight: normal;
+	font-size: 0.7em;
+	word-spacing: normal;
+	text-transform: none;
+	font-family: Arial, Verdana, Helvetica, sans-serif;
+	letter-spacing: normal;
+	background-color: #ffffff;
+	padding: 0px;
+	margin: 0px;
+	height: 100%;
+	left: 0px;
+	right: 0px;
+	border: 0px;
+}
+
+/* Panel Historial */
+#PnlHistory
+{    
+    background-color: #ffffff;
+}
+
+.History
+{
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: solid 1px #dddddd;
+}
+
+.History tr
+{
+    height: 20px;
+}
+
+.History tr.alt
+{
+}
+
+.History td
+{
+    border-left: solid 1px #dddddd;
+    border-right: solid 1px #dddddd;
+}
+/* Panel Historial - Fin */
+
+/* Panel Datos */
+#PnlData
+{
+    background-color: #ffffff;
+}
+
+.MapTable
+{
+    background-color: #3a6ea5;
+    color: #ffffff;
+    border-collapse: collapse;
+    border-width: 0px;
+}
+
+.MapTable tr
+{
+    height: 18px;
+}
+
+.MapTable td
+{
+    border: solid 1px #dddddd;
+    text-align: center;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+.Data
+{    
+    width: 100%;
+    border-collapse: collapse;
+    border-width: 0px;
+}
+
+.Data tr
+{
+    cursor: pointer;    
+    height: 22px;
+    text-align: right;
+}
+
+.Data tr.alt
+{
+}
+
+.Data tr.More
+{
+    text-align: left;
+    height: auto;
+    background-color: #f1f1f1;    
+}
+
+.Data tr.More td
+{
+    padding-left: 4px;
+}
+
+.Data td
+{
+    border: solid 1px #dddddd;
+}
+/* Panel Datos - Fin */
+
+/* Cabecera */
+#hd
+{
+    font-size: 8pt;   
+}
+
+#hd .title
+{
+    font-size: 12pt;
+    font-weight: bold;
+    font-family: Verdana;
+}
+
+#hd .subtitle
+{
+    font-size: 8pt;
+    font-family: Verdana;
+}
+
+#hd .fecha
+{
+    font-size: 8pt;
+}
+
+#hd span.value
+{
+    font-size: 10pt;
+}
+
+/* Cabecera - End */
+</style><body>
+	<table id="hd">
+		<tr>
+			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 16-diciembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2026</span><br />Incluye: <span class='value'>Sólo Proyectos</span></b></td>
+		</tr>
+	</table>
+	
+                    <table class="History" cellspacing="0" cellpadding="1">
+                
+                    <tr align="right">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto">
+                            TOTAL
+                            
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            48,594,496,937
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            79,315,880,514
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            74,434,745,328
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            67,311,430,447
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            63,229,302,975
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            58,412,042,871
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            56,362,436,091
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;73.6</td>
+                    </tr>
+                
+                    <tr align="right" class="alt">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto" tabindex="9">
+                            Nivel de Gobierno M: GOBIERNOS LOCALES
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="10">
+                            14,579,409,942
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
+                            35,411,775,866
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
+                            32,637,732,336
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
+                            27,583,224,973
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
+                            25,511,921,521
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="15">
+                            22,580,929,285
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
+                            21,476,923,062
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;63.8</td>
+                    </tr>
+                
+                    <tr align="right">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto">
+                            Gob.Loc./Mancom. M: MUNICIPALIDADES
+                            
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            14,579,409,942
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            35,409,131,745
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            32,635,314,556
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            27,580,807,592
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            25,509,504,140
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            22,578,519,903
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            21,474,513,680
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;63.8</td>
+                    </tr>
+                
+                    <tr align="right" class="alt">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto" tabindex="9">
+                            Departamento 14: LAMBAYEQUE
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="10">
+                            188,653,665
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
+                            518,366,834
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
+                            478,171,641
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
+                            415,919,935
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
+                            368,670,282
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="15">
+                            323,001,959
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
+                            319,099,934
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;62.3</td>
+                    </tr>
+                
+                    <tr align="right">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto">
+                            Municipalidad 140105-301216: MUNICIPALIDAD DISTRITAL DE JOSE LEONARDO ORTIZ
+                            
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            5,071,821
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            36,863,853
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            35,932,609
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            34,008,507
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            27,312,076
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            26,918,058
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            26,759,214
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;73.0</td>
+                    </tr>
+                
+                    </table>
+                <table id="ctl00_CPH1_Mt0" class="MapTable" style="width:100%;">
+		<tr id="ctl00_CPH1_Mt0_Row0">
+			<td id="ctl00_CPH1_Mt0_td1" title="Concepto" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td1&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="cursor:hand;">Proyecto</td><td id="ctl00_CPH1_Mt0_td2" title="Presupuesto Institucional de Apertura" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td2&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIA</td><td id="ctl00_CPH1_Mt0_td3" title="Presupuesto Institucional Modificado" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td3&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIM</td><td id="ctl00_CPH1_Mt0_td9" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td9&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Certificación</td><td id="ctl00_CPH1_Mt0_td4" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td4&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Compromiso Anual</td><td id="ctl00_CPH1_Mt0_TableCell1" title="Ejecución de Gastos en las diferentes fases" colspan="3">
+                                Ejecución
+                                </td><td id="ctl00_CPH1_Mt0_td8" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td8&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:50px;cursor:hand;">Avance %&nbsp;
+                            </td>
+		</tr><tr id="ctl00_CPH1_Mt0_Row1">
+			<td id="ctl00_CPH1_Mt0_td5" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td5&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Atención de Compromiso Mensual&nbsp;
+                            </td><td id="ctl00_CPH1_Mt0_td6" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td6&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">Devengado&nbsp;
+                            </td><td id="ctl00_CPH1_Mt0_td7" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td7&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">Girado&nbsp;
+                            </td>
+		</tr>
+	</table>
+                            <table class="Data" cellspacing="0" cellpadding="1">
+                        
+                            <tr id="tr0" onclick='kCod="2001621";tr_clk(0, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left" style="width: auto">
+                                    2001621: ESTUDIOS DE PRE-INVERSION
+                                    
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    423,318
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    141,500
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    141,000
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    141,000
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    141,000
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    97,500
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    97,500
+                                </td>
+                                <td style="white-space: nowrap; width: 50px">&nbsp;
+                                    68.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr1" onclick='kCod="2379809";tr_clk(1, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2379809: REHABILITACION DE LOS COLECTORES PRIMARIOS Y SECUNDARIOS DEL DISTRITO DE LEONARDO ORTIZ, PROVINCIA DE CHICLAYO, DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    578,384
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr2" onclick='kCod="2455123";tr_clk(2, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2455123: RECONSTRUCCION DE LA AV. CULPON DESDE AV. CHICLAYO HASTA AV. PERU, PROLONG. AV. JORGE CHAVEZ DESDE AV. MEXICO HASTA CA. CAROLINA Y CA. SAN FERNANDO DESDE CA. ANTENOR ORREGO HASTA AV. CHICLAYO, DEL DISTRITO DE JOSE LEONARDO ORTIZ, PROVINCIA DE CHICLAYO - LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    295,490
+                                </td>
+                                <td>
+                                    295,490
+                                </td>
+                                <td>
+                                    295,490
+                                </td>
+                                <td>
+                                    295,490
+                                </td>
+                                <td>
+                                    295,490
+                                </td>
+                                <td>
+                                    295,490
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr3" onclick='kCod="2500472";tr_clk(3, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2500472: RECUPERACION DE LA INFRAESTRUCTURA DE LA INSTITUCION EDUCATIVA MATER ADMIRABILIS- DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    6,831,360
+                                </td>
+                                <td>
+                                    6,831,358
+                                </td>
+                                <td>
+                                    6,831,358
+                                </td>
+                                <td>
+                                    6,155,210
+                                </td>
+                                <td>
+                                    6,016,340
+                                </td>
+                                <td>
+                                    6,016,340
+                                </td>
+                                <td>&nbsp;
+                                    88.1
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr4" onclick='kCod="2500610";tr_clk(4, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2500610: REHABILITACION DE LA INFRAESTRUCTURA DE LA INSTITUCION EDUCATIVA N° 10826 CARLOS CASTAÑEDA IPARRAGUIRRE- DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    50,000
+                                </td>
+                                <td>
+                                    50,000
+                                </td>
+                                <td>
+                                    50,000
+                                </td>
+                                <td>
+                                    50,000
+                                </td>
+                                <td>
+                                    50,000
+                                </td>
+                                <td>
+                                    50,000
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr5" onclick='kCod="2536954";tr_clk(5, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2536954: MEJORAMIENTO EL SERVICIO DE AGUA POTALE Y ALCANTARILLADO DE LA CALLE SAN SALVADOR, DESDE LA CALLE SAN PEDRO HASTA LA AV. KENNEDY DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    20,000
+                                </td>
+                                <td>
+                                    20,000
+                                </td>
+                                <td>
+                                    20,000
+                                </td>
+                                <td>
+                                    20,000
+                                </td>
+                                <td>
+                                    20,000
+                                </td>
+                                <td>
+                                    20,000
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr6" onclick='kCod="2539622";tr_clk(6, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2539622: RECONSTRUCCION TRAMO 1 - 1197 - AV. SAENZ PEÑA DESDE AV. AUGUSTO B. LEGUIA HASTA AV. MEXICO, Y DEL TRAMO 1 - 1199 AV. SAN MARTIN DESDE AV. MEXICO HASTA CA. VENEZUELA, DISTRITO DE JOSE LEONARDO ORTIZ - CHICLAYO - LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    318,992
+                                </td>
+                                <td>
+                                    284,992
+                                </td>
+                                <td>
+                                    284,992
+                                </td>
+                                <td>
+                                    284,992
+                                </td>
+                                <td>
+                                    284,992
+                                </td>
+                                <td>
+                                    284,992
+                                </td>
+                                <td>
+                                    284,992
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr7" onclick='kCod="2558769";tr_clk(7, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2558769: MEJORAMIENTO DEL PARQUE LAS PILETAS, DE LA URBANIZACION BARSALLO DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    1,317,389
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr8" onclick='kCod="2558933";tr_clk(8, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2558933: CREACION DEL PARQUE EL OLVIDO, DEL SECTOR 2 DE LA UPIS PRIMERO DE MAYO DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    1,780,000
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr9" onclick='kCod="2571195";tr_clk(9, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2571195: CREACION DEL SERVICIO DE MOVILIDAD URBANA DE LA UPIS LA EXPLANADA DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    12,231
+                                </td>
+                                <td>
+                                    12,231
+                                </td>
+                                <td>
+                                    12,231
+                                </td>
+                                <td>
+                                    12,231
+                                </td>
+                                <td>
+                                    12,231
+                                </td>
+                                <td>
+                                    12,231
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr10" onclick='kCod="2572348";tr_clk(10, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2572348: CREACION DE LOS SERVICIOS RECREACIONALES DEL PARQUE GARCES DEL DISTRITO DE JOSE LEONARDO ORTIZ - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    712,122
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr11" onclick='kCod="2626669";tr_clk(11, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2626669: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN SECTOR 4 COMPRENDIDO ENTRE AV. SAENZ PEÑA, AV. MEXICO, CALLE CASTAÑEDA, CA. VIRREY TOLEDO, AV. JORGE CHAVEZ, PROLONGACION AV. JOSE QUIÑONEZ Y AV NICOLAS DE PIEROLA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    99,000
+                                </td>
+                                <td>
+                                    99,000
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr12" onclick='kCod="2629946";tr_clk(12, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2629946: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN AV. ESPAÑA DESDE AV. CHICLAYO HASTA AV. DORADO DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    49,568
+                                </td>
+                                <td>
+                                    49,567
+                                </td>
+                                <td>
+                                    49,567
+                                </td>
+                                <td>
+                                    49,567
+                                </td>
+                                <td>
+                                    49,567
+                                </td>
+                                <td>
+                                    49,567
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr13" onclick='kCod="2630965";tr_clk(13, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2630965: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN CA. JHON F. KENNEDY TRAMO (REMIGIO SILVA AL DORADO), CA. LAMBAYEQUE TRAMO (EL DORADO A 28 DE JULIO), Y EL SISTEMA DE ALCANTARILLADO EN CA. JHON F. KENNEDY TRAMO (REMIGIO SILVA A SAN SALVADOR), TRAMO (PANAMA AL DORADO), CA LAMBAYEQUE TRAMO (EL DORADO A 28 DE JULIO) DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    25,343
+                                </td>
+                                <td>
+                                    25,343
+                                </td>
+                                <td>
+                                    25,343
+                                </td>
+                                <td>
+                                    25,343
+                                </td>
+                                <td>
+                                    25,343
+                                </td>
+                                <td>
+                                    25,343
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr14" onclick='kCod="2643154";tr_clk(14, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2643154: CONSTRUCCION DE PTAR; EN EL(LA) CAMAL MUNICIPAL DEL DISTRITO DE JOSE LEONARDO ORTIZ, PROVINCIA CHICLAYO, DEPARTAMENTO LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    593,365
+                                </td>
+                                <td>
+                                    572,939
+                                </td>
+                                <td>
+                                    572,939
+                                </td>
+                                <td>
+                                    205,014
+                                </td>
+                                <td>
+                                    177,682
+                                </td>
+                                <td>
+                                    177,682
+                                </td>
+                                <td>&nbsp;
+                                    29.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr15" onclick='kCod="2647242";tr_clk(15, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2647242: MEJORAMIENTO DEL SERVICIO DE FAENADO DE ANIMALES DE ABASTO EN MATADERO MUNICIPAL DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    4,767,537
+                                </td>
+                                <td>
+                                    4,767,537
+                                </td>
+                                <td>
+                                    4,612,509
+                                </td>
+                                <td>
+                                    3,656,367
+                                </td>
+                                <td>
+                                    3,642,862
+                                </td>
+                                <td>
+                                    3,484,018
+                                </td>
+                                <td>&nbsp;
+                                    76.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr16" onclick='kCod="2658108";tr_clk(16, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2658108: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN EL SECTOR 18 COMPRENDIDO ENTRE LA AV. LA DESPENSA, AV. LAMBAYEQUE, CA. SAN FERNANDO, AV MARIANO CORNEJO Y AV MEXICO DEL DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    16,200
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr17" onclick='kCod="2658488";tr_clk(17, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2658488: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN EL SECTOR 16 COMPRENDIDO ENTRE LA CA. SAN MARTIN, AV.MEXICO, AV. JORGE CHAVEZ, CA. PANAMA, CA. CARLOS CASTAÑEDA, PROLONGACION CA. CAROLINA, CA. JORGE STEWARD Y AV. CHICLAYO DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    93,084
+                                </td>
+                                <td>
+                                    93,084
+                                </td>
+                                <td>
+                                    70,200
+                                </td>
+                                <td>
+                                    70,200
+                                </td>
+                                <td>
+                                    70,200
+                                </td>
+                                <td>
+                                    70,200
+                                </td>
+                                <td>&nbsp;
+                                    75.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr18" onclick='kCod="2658519";tr_clk(18, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2658519: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN EL SECTOR 10 COMPRENDIDO AV. MEXICO, AV. MARIANO CORNEJO, AV. AUGUSTO B. LEGUIA, AV. EUFENIO LORA Y LORA, DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    130,000
+                                </td>
+                                <td>
+                                    123,500
+                                </td>
+                                <td>
+                                    123,500
+                                </td>
+                                <td>
+                                    43,225
+                                </td>
+                                <td>
+                                    43,225
+                                </td>
+                                <td>
+                                    43,225
+                                </td>
+                                <td>&nbsp;
+                                    33.3
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr19" onclick='kCod="2658608";tr_clk(19, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2658608: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN EL SECTOR 19 COMPRENDIDO ENTRE LA AV. CHICLAYO, AV. LA DESPENSA, AV. MEXICO, AV. JOSE EUFENIO LORA Y LORA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr20" onclick='kCod="2660753";tr_clk(20, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2660753: MEJORAMIENTO DEL SERVICIO DE EDUCACION PRIMARIA EN I.E. 10834 SANTA ANA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    100,000
+                                </td>
+                                <td>
+                                    180,000
+                                </td>
+                                <td>
+                                    180,000
+                                </td>
+                                <td>
+                                    162,000
+                                </td>
+                                <td>
+                                    64,800
+                                </td>
+                                <td>
+                                    64,800
+                                </td>
+                                <td>
+                                    64,800
+                                </td>
+                                <td>&nbsp;
+                                    36.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr21" onclick='kCod="2661716";tr_clk(21, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2661716: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN SECTOR 3 COMPRENDIDO ENTRE LA AV. AMERICA, AV. EL DORADO, AV JOSE BALTA Y AV MEXICO DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    100,000
+                                </td>
+                                <td>
+                                    100,000
+                                </td>
+                                <td>
+                                    90,000
+                                </td>
+                                <td>
+                                    90,000
+                                </td>
+                                <td>
+                                    31,500
+                                </td>
+                                <td>
+                                    31,500
+                                </td>
+                                <td>
+                                    31,500
+                                </td>
+                                <td>&nbsp;
+                                    31.5
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr22" onclick='kCod="2667609";tr_clk(22, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2667609: MEJORAMIENTO DEL SERVICIO DE EDUCACION PRIMARIA EN I.E. 10011 FRANCISCO BOLOGNESI CERVANTES DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    100,000
+                                </td>
+                                <td>
+                                    18,183
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr23" onclick='kCod="2669033";tr_clk(23, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2669033: CREACION DEL SERVICIO DE AGUA POTABLE URBANO Y CREACION DEL SERVICIO DE ALCANTARILLADO EN LOS PUEBLOS JOVENES CULPON, INDOAMERICA Y SALITRAL DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    141,158
+                                </td>
+                                <td>
+                                    141,158
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr24" onclick='kCod="2671713";tr_clk(24, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2671713: MEJORAMIENTO DEL SERVICIO DE MOVILIDAD URBANA EN AV. JHON F. KENNEDY COMPRENDIDO DESDE LA CA. REMIGIO SILVA HASTA LA AV. EL DORADO Y CA. LAMBAYEQUE COMPRENDIDO DESDE LA AV. EL DORADO HASTA AUGUSTO B. LEGUIA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    10,270,833
+                                </td>
+                                <td>
+                                    10,115,216
+                                </td>
+                                <td>
+                                    9,011,823
+                                </td>
+                                <td>
+                                    5,005,058
+                                </td>
+                                <td>
+                                    4,986,558
+                                </td>
+                                <td>
+                                    4,986,558
+                                </td>
+                                <td>&nbsp;
+                                    48.6
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr25" onclick='kCod="2671714";tr_clk(25, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2671714: MEJORAMIENTO DEL SERVICIO DE MOVILIDAD URBANA EN CALLE ARGENTINA DESDE LA CA. NICARAGUA HASTA LA CA. SIMON BOLIVAR DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    144,421
+                                </td>
+                                <td>
+                                    38,657
+                                </td>
+                                <td>
+                                    38,657
+                                </td>
+                                <td>
+                                    38,657
+                                </td>
+                                <td>
+                                    38,657
+                                </td>
+                                <td>
+                                    38,657
+                                </td>
+                                <td>&nbsp;
+                                    26.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr26" onclick='kCod="2673681";tr_clk(26, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2673681: MEJORAMIENTO DEL SERVICIO DE MOVILIDAD URBANA EN LA AV. SIMON BOLIVAR COMPRENDIDO DESDE AV. CHICLAYO HASTA LA CA. TAHUANTINSUYO Y CA. FERREÑAFE COMPRENDIDO DESDE CA. TAHUANTINSUYO HASTA AV. AUGUSTO B. LEGUIA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    6,560,433
+                                </td>
+                                <td>
+                                    6,552,432
+                                </td>
+                                <td>
+                                    6,546,767
+                                </td>
+                                <td>
+                                    6,398,327
+                                </td>
+                                <td>
+                                    6,398,327
+                                </td>
+                                <td>
+                                    6,398,327
+                                </td>
+                                <td>&nbsp;
+                                    97.5
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr27" onclick='kCod="2673683";tr_clk(27, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2673683: MEJORAMIENTO DEL SERVICIO DE MOVILIDAD URBANA EN AV. ESPAÑA DESDE LA AV. CHICLAYO HASTA AV. EL DORADO DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    4,459,100
+                                </td>
+                                <td>
+                                    4,459,099
+                                </td>
+                                <td>
+                                    4,459,099
+                                </td>
+                                <td>
+                                    4,459,099
+                                </td>
+                                <td>
+                                    4,459,099
+                                </td>
+                                <td>
+                                    4,459,099
+                                </td>
+                                <td>&nbsp;
+                                    100.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr28" onclick='kCod="2679152";tr_clk(28, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2679152: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y CREACION DEL SERVICIO DE ALCANTARILLADO EN LA UPIS MIRAFLORES COMPRENDIDO ENTRE LA AV. RAMIRO PRIALE PRIALE, CA. HUANCAYO, AV. PERU, AV. TACNA, CA. GARCILAZO DE LA VEGA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    190,788
+                                </td>
+                                <td>
+                                    190,787
+                                </td>
+                                <td>
+                                    151,271
+                                </td>
+                                <td>
+                                    151,271
+                                </td>
+                                <td>
+                                    52,945
+                                </td>
+                                <td>
+                                    52,945
+                                </td>
+                                <td>&nbsp;
+                                    27.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr29" onclick='kCod="2690072";tr_clk(29, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2690072: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO EN EN EL SECTOR 11 COMPRENDIDO CA. JORGE CHAVEZ, AV. MEXICO, AV. AGRICULTURA DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    110,000
+                                </td>
+                                <td>
+                                    99,000
+                                </td>
+                                <td>
+                                    84,150
+                                </td>
+                                <td>
+                                    84,150
+                                </td>
+                                <td>
+                                    84,150
+                                </td>
+                                <td>&nbsp;
+                                    76.5
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr30" onclick='kCod="2710861";tr_clk(30, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2710861: CONSTRUCCION DE PLATAFORMA PARA DISCAPACITADOS Y SEÑALIZACION HORIZONTAL; EN EL(LA) MUNICIPALIDAD DISTRITAL DE JOSE LEONARDO ORTIZ DISTRITO DE JOSE LEONARDO ORTIZ, PROVINCIA CHICLAYO, DEPARTAMENTO LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    199,789
+                                </td>
+                                <td>
+                                    199,785
+                                </td>
+                                <td>
+                                    199,785
+                                </td>
+                                <td>
+                                    8,600
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr31" onclick='kCod="2712172";tr_clk(31, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2712172: CREACION DEL SERVICIO DE MOVILIDAD URBANA EN CA. SAN PEDRO COMPRENDIDO DESDE LA CA. SAN PEDRO C2 HASTA AV. MEXICO Y CA. DANIEL ALCIDES CARRION COMPRENDIDO CA. SAN FELIPE HASTA CA. SALAS DISTRITO DE JOSE LEONARDO ORTIZ DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    42,000
+                                </td>
+                                <td>
+                                    41,475
+                                </td>
+                                <td>
+                                    41,475
+                                </td>
+                                <td>
+                                    41,475
+                                </td>
+                                <td>
+                                    16,590
+                                </td>
+                                <td>
+                                    16,590
+                                </td>
+                                <td>&nbsp;
+                                    39.5
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr32" onclick='kCod="2725438";tr_clk(32, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    2725438: RENOVACION DE CALZADA O PISTA, VEREDA O ACERA Y SEÑALES DE TRAFICO; EN EL(LA) AV.BALTA TRAMO COMPRENDIDO ENTRE CA.CARABAYA Y AV.CHICLAYO (MARGEN IZQUIERDO) DISTRITO DE JOSE LEONARDO ORTIZ, PROVINCIA CHICLAYO, DEPARTAMENTO LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    338,094
+                                </td>
+                                <td>
+                                    337,959
+                                </td>
+                                <td>
+                                    20,500
+                                </td>
+                                <td>
+                                    20,500
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>
+                                    0
+                                </td>
+                                <td>&nbsp;
+                                    0.0
+                                </td>
+                            </tr>
+                            
+                        
+                            </table>
+                        
+</body>
